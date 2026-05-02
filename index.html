@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Alex Parker</a>
+      <button class="menu-toggle" aria-label="Open navigation menu">☰</button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-tag">UI &amp; Web Designer</div>
+          <h1>Hi, I'm Alex — creating modern experiences with code.</h1>
+          <p>
+            I build responsive websites, interactive interfaces, and playful digital
+            experiences. My work blends clean design, strong storytelling, and fun
+            interactions like the snake game below.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="projects.html">View Projects</a>
+            <a class="button secondary" href="about.html">Learn More</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>5+</strong>
+              <span>Years of work</span>
+            </div>
+            <div>
+              <strong>12</strong>
+              <span>Projects completed</span>
+            </div>
+            <div>
+              <strong>GitHub</strong>
+              <span><a href="https://github.com/" target="_blank">repo</a></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="profile-card">
+            <div class="profile-image">
+              <img src="assets/images/profile.svg" alt="Profile sample" />
+            </div>
+            <div class="profile-details">
+              <p class="profile-label">Featured Project</p>
+              <h2>Snake Challenge</h2>
+              <p>Play a responsive canvas snake game with glowing colors and smooth controls.</p>
+            </div>
+          </div>
+
+          <div class="game-card">
+            <div class="game-header">
+              <div>
+                <p>Snake Game</p>
+                <span>Use arrow keys or WASD</span>
+              </div>
+              <span class="score-label">Score: <strong id="score">0</strong></span>
+            </div>
+            <div class="game-area">
+              <canvas id="snakeCanvas" width="360" height="360"></canvas>
+            </div>
+            <div class="game-controls">
+              <button id="startGame">Start</button>
+              <button id="resetGame">Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-section container">
+      <div class="feature-item">
+        <h3>Responsive UI</h3>
+        <p>Layouts that adapt smoothly across phones, tablets, and desktops.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Clean Code</h3>
+        <p>Modular HTML, SCSS-inspired CSS, and maintainable JavaScript structure.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Interactive Experiences</h3>
+        <p>Games, animation, and micro-interactions make the site engaging.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Alex Parker. Built with HTML, CSS, and JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/" target="_blank">GitHub</a>
+        <a href="https://www.codecademy.com/" target="_blank">Codecademy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/snake.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
