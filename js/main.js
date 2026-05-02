@@ -10,5 +10,5 @@ if (menuToggle && siteNav) {
 const currentYear = new Date().getFullYear();
 const footerText = document.querySelector('.site-footer p');
 if (footerText) {
-  footerText.textContent = `© ${currentYear} Alex Parker. Built with HTML, CSS, and JavaScript.`;
+  footerText.textContent = `© ${currentYear} Omar Maharramli. Built with HTML, CSS, and JavaScript.`;
 }
